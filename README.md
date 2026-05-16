@@ -1,1 +1,1 @@
-# rock-pa
+# rock paper scissor game
